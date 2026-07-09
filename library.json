@@ -1,0 +1,27 @@
+{
+  "name": "BridgeProtocol",
+  "version": "1.0.0",
+  "description": "Framed binary USB bridge protocol for ESP32 <-> Termux/Linux host communication, no root required. Pairs with the espbridge Python library.",
+  "keywords": ["esp32", "usb", "protocol", "termux", "bridge", "framing"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/7wp81x/BridgeProtocol"
+  },
+  "authors": [{ "name": "7wp81x" }],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "dependencies": {
+    "bblanchon/ArduinoJson": "^7"
+  },
+  "build": {
+    "srcDir": "src"
+  },
+  "examples": [
+    {
+      "name": "EchoCmd",
+      "base": "examples/EchoCmd",
+      "files": ["EchoCmd.ino"]
+    }
+  ]
+}
