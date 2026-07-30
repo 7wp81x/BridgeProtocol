@@ -8,7 +8,7 @@ This is the firmware-side transport layer extracted from
 BLE, or any specific use case — it just gets JSON commands and binary
 chunks reliably across USB CDC, with request/response matching and
 sliding-window-friendly ACKs. Pairs with the
-[`espbridge`](../espbridge-python) Python library, which speaks the exact
+[`espbridge`](https://github.com/7wp81x/ESP-Bridge) Python library, which speaks the exact
 same frames.
 
 ## Install
