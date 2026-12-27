@@ -1,5 +1,10 @@
 # BridgeProtocol
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![C++](https://img.shields.io/badge/language-C%2B%2B-blue.svg)
+![ESP32](https://img.shields.io/badge/hardware-ESP32-orange.svg)
+![Host](https://img.shields.io/badge/host-Termux%20%2F%20Linux-green.svg)
+
 Framed binary USB bridge protocol for ESP32 ↔ Termux/Linux host
 communication — no root required on the host side.
 
